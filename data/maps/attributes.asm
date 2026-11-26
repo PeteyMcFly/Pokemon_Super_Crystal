@@ -708,3 +708,11 @@ SECTION "Map Attributes", ROMX
 	map_attributes SeafoamCave, SEAFOAM_CAVE, $00, 0
 	map_attributes CeruleanCave1F, CERULEAN_CAVE_1F, $00, 0
 	map_attributes CeruleanCave2F, CERULEAN_CAVE_2F, $00, 0
+	map_attributes LavenderTower2Fradio, LAV_RADIO_TOWER_2F, $00, 0
+	map_attributes LavenderTower3Ffacility, LAV_RADIO_TOWER_3F, $00, 0
+	map_attributes LavenderTower4Funderground, LAV_RADIO_TOWER_4F, $00, 0
+	map_attributes LavenderTower5Fstation, LAV_RADIO_TOWER_5F, $00, 0
+	map_attributes LavenderTower6Felitefour, LAV_RADIO_TOWER_6F, $00, 0
+	map_attributes LavenderTower7Flab, LAV_RADIO_TOWER_7F, $00, 0
+	map_attributes LavenderTower8Fchampions, LAV_RADIO_TOWER_8F, $00, 0
+	map_attributes LavenderTower9Ftower, LAV_RADIO_TOWER_9F, $00, 0

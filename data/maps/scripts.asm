@@ -499,3 +499,15 @@ INCLUDE "maps/SeafoamCave.asm"
 INCLUDE "maps/CeruleanCave1F.asm"
 INCLUDE "maps/CeruleanCave2F.asm"
 
+SECTION "Map Scripts 27", ROMX
+
+INCLUDE "maps/LavenderTower2Fradio.asm"
+INCLUDE "maps/LavenderTower3Ffacility.asm"
+INCLUDE "maps/LavenderTower4Funderground.asm"
+INCLUDE "maps/LavenderTower5Fstation.asm"
+INCLUDE "maps/LavenderTower6Felitefour.asm"
+INCLUDE "maps/LavenderTower7Flab.asm"
+INCLUDE "maps/LavenderTower8Fchampions.asm"
+INCLUDE "maps/LavenderTower9Ftower.asm"
+
+

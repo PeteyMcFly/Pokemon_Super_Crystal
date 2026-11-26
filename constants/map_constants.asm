@@ -367,6 +367,14 @@ ENDM
 	map_const LAV_RADIO_TOWER_1F,                          10,  4 ; 12
 	map_const ROUTE_8_SAFFRON_GATE,                         5,  4 ; 13
 	map_const ROUTE_12_SUPER_ROD_HOUSE,                     4,  4 ; 14
+	map_const LAV_RADIO_TOWER_2F,                           8,  5 ; 15
+	map_const LAV_RADIO_TOWER_3F,                           8,  5 ; 16
+	map_const LAV_RADIO_TOWER_4F,                           8,  5 ; 17
+	map_const LAV_RADIO_TOWER_5F,                           8,  5 ; 18
+	map_const LAV_RADIO_TOWER_6F,                           8,  5 ; 19
+	map_const LAV_RADIO_TOWER_7F,                           8,  5 ; 20
+	map_const LAV_RADIO_TOWER_8F,                           8,  5 ; 21
+	map_const LAV_RADIO_TOWER_9F,                           9, 11 ; 22
 
 	newgroup                                                      ; 19
 
@@ -497,6 +505,7 @@ ENDM
 	map_const ROUTE_31_VIOLET_GATE,                         5,  4 ; 11
 
 	newgroup                                                      ; 27
+
 	map_const RYOKAN_OUTSIDE,                              15, 15 ;  1
 	map_const RYOKAN_1F,                                   10,  6 ;  2
 	map_const RYOKAN_2F,                                   10,  4 ;  3
@@ -504,4 +513,5 @@ ENDM
 	map_const RYOKAN_ROOMS,                                 4, 16 ;  5
 	map_const RYOKAN_ONSEN,                                14, 12 ;  6
 	map_const RYOKAN_ELEVATOR,                              1,  2 ;  7
-	map_const RYOKAN_DINING_HALL,                           7,  4 ;  8
+	map_const RYOKAN_DINING_HALL,                           7,  4 ;  8	
+

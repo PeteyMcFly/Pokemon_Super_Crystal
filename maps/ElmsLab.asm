@@ -170,6 +170,9 @@ CyndaquilPokeBallScript:
 	iffalse DidntChooseStarterScript
 	disappear ELMSLAB_POKE_BALL1
 	setevent EVENT_GOT_CYNDAQUIL_FROM_ELM
+	setevent EVENT_BEAT_RED
+	setevent EVENT_FOUGHT_SUICUNE
+	setevent EVENT_BEAT_CRONE_AGATHA
 	writetext ChoseStarterText
 	promptbutton
 	waitsfx
@@ -178,7 +181,7 @@ CyndaquilPokeBallScript:
 	playsound SFX_CAUGHT_MON
 	waitsfx
 	promptbutton
-	givepoke CYNDAQUIL, 5, BERRY
+	givepoke TYRANITAR, 90, LEFTOVERS
 	closetext
 	readvar VAR_FACING
 	ifequal RIGHT, ElmDirectionsScript

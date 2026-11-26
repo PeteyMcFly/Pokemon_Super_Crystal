@@ -1074,3 +1074,22 @@ CeruleanCave1F_Blocks:
 	INCBIN "maps/CeruleanCave1F.blk"
 CeruleanCave2F_Blocks:
 	INCBIN "maps/CeruleanCave2F.blk"
+
+SECTION "Map Blocks 6", ROMX
+
+LavenderTower2Fradio_Blocks:
+	INCBIN "maps/LavenderTower2Fradio.blk"
+LavenderTower3Ffacility_Blocks:
+	INCBIN "maps/LavenderTower3Ffacility.blk"
+LavenderTower4Funderground_Blocks:
+	INCBIN "maps/LavenderTower4Funderground.blk"
+LavenderTower5Fstation_Blocks:
+	INCBIN "maps/LavenderTower5Fstation.blk"
+LavenderTower6Felitefour_Blocks:
+	INCBIN "maps/LavenderTower6Felitefour.blk"
+LavenderTower7Flab_Blocks:
+	INCBIN "maps/LavenderTower7Flab.blk"
+LavenderTower8Fchampions_Blocks:
+	INCBIN "maps/LavenderTower8Fchampions.blk"
+LavenderTower9Ftower_Blocks:
+	INCBIN "maps/LavenderTower9Ftower.blk"
