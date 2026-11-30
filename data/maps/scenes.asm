@@ -83,4 +83,5 @@ MapScenes::
 	scene_var RYOKAN_3F,                                   wRyokan3FSceneID
 	scene_var RYOKAN_ONSEN,                                wRyokanOnsenSceneID
 	scene_var RYOKAN_1F,                                   wRyokan1FSceneID
+	scene_var LAV_RADIO_TOWER_8F,                          wLavTower8FSceneID
 	db -1 ; end

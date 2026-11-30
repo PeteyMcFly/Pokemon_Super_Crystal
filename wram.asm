@@ -2706,6 +2706,7 @@ wMobileBattleRoomSceneID::                        db ; d9c0
 wRyokan3FSceneID::                                db ; d9c1
 wRyokanOnsenSceneID::                             db ; d9c2
 wRyokan1FSceneID::                                db ; d9c3
+wLavTower8FSceneID::                              db ; d9c4
 
 	ds 46
 

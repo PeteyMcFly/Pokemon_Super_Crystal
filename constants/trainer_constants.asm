@@ -103,6 +103,7 @@ KRIS EQU __enum__
 	const JED
 	const MARC
 	const RICH
+	const HONSHU
 
 	trainerclass ERIKA ; 15
 	const ERIKA1
@@ -505,6 +506,7 @@ KRIS EQU __enum__
 	const DUNCAN
 	const EDDIE
 	const COREY
+	const HOKKAIDO
 
 	trainerclass FIREBREATHER ; 30
 	const OTIS
@@ -555,6 +557,7 @@ KRIS EQU __enum__
 	const GILBERT
 	const JARED
 	const RODNEY
+	const SHIKOKU
 
 	trainerclass PICNICKER ; 35
 	const LIZ1
@@ -625,6 +628,7 @@ KRIS EQU __enum__
 	const GAKU
 	const MASA
 	const KOJI
+	const RYUKYU
 
 	trainerclass MEDIUM ; 39
 	const MARTHA
@@ -634,6 +638,7 @@ KRIS EQU __enum__
 	const ETHEL
 	const REBECCA
 	const DORIS
+	const KYUSHU
 
 	trainerclass BOARDER ; 3a
 	const RONALD
@@ -703,6 +708,7 @@ KRIS EQU __enum__
 
 	trainerclass MYSTICALMAN ; 43
 	const EUSINE
+	const EUSINE2
 
 	trainerclass PKMNMASTER ; 44
 	const NOLAN

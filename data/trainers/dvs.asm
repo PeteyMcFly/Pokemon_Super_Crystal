@@ -67,7 +67,7 @@ TrainerClassDVs:
 	dn 15, 12, 13, 13 ; BLUE
 	dn  9,  8,  8,  8 ; OFFICER
 	dn  7, 14, 10,  8 ; GRUNTF
-	dn  9,  8,  8,  8 ; MYSTICALMAN
+	dn  9, 13, 13, 12 ; MYSTICALMAN
 	dn 13, 13, 13, 13 ; PKMNMASTER
 	dn 10,  9,  9, 10 ; TRAVELER
 	dn 12, 11, 13, 11 ; OUTLAW

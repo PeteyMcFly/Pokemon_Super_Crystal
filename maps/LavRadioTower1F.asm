@@ -245,11 +245,16 @@ LavRadioTower1FDirectoryText:
 	text "1F RECEPTION"
 	line "2F SALES"
 
-	para "3F PERSONNEL"
-	line "4F PRODUCTION"
+	para "3F PRODUCTION"
+	line "4F PERSONNEL"
 
-	para "5F DIRECTOR'S"
-	line "   OFFICE"
+	para "5F BREAKROOM"
+	line "6F SECURITY"
+
+	para "7F GRAVEYARD"
+	line "8F TOP SECRET"
+	cont "9F ROOFTOP"
+
 	done
 
 LavRadioTower1FPokeFluteSignText:
