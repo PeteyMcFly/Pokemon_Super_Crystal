@@ -1,9 +1,79 @@
     object_const_def ; object_event constants
+    const LAVENDERTOWER2F_POKE_BALL
+    const LAVENDERTOWER2F_COLUMBO
 
 LavenderTower2Fradio_MapScripts:
     db 0 ; scene scripts
 
     db 0 ; callbacks
+
+ColumboLavenderTowerScript:
+	opentext
+	writetext ColumboLavenderText
+	waitbutton
+	closetext
+    special FadeBlackQuickly
+	disappear LAVENDERTOWER2F_COLUMBO
+	pause 15
+	special FadeInQuickly
+	pause 30
+	end
+
+ColumboLavenderText:
+    text "Oh heya there"
+    line "kid! What are"
+    cont "you doing here?"
+
+    para "I've just"
+    line "finished up an"
+    
+    para "investigation"
+    line "here at the old"
+    cont "RADIO TOWER."
+
+    para "Nah, sorry kid."
+    line "I can't really"
+    cont "tell you what"
+
+    para "the heck is"
+    line "going on here."
+
+    para "There are some"
+    line "reports here"
+    
+    para "left on the"
+    line "tables that can"
+    cont "clue you in."
+
+    para "This thing is"
+    line "above my paygrade!"
+
+    para "I chase after"
+    line "criminals, not"
+    cont "the supernatural!"
+
+    para "In fact kid, I"
+    line "even get scared"
+
+    para "when things go"
+    line "bump in the day!"
+
+    para "I'll be heading"
+    line "back to SAFFRON"
+    cont "CITY soon."
+
+    para "Be careful here,"
+    line "kid. This place"
+
+    para "Is a lot more"
+    line "dangerous than"
+
+    para "the TEAM ROCKET"
+    line "bozos you took"
+
+    cont "out in the other"
+    cont "RADIO TOWER."
+    done
 
 LavRadioTower2Notice:
 	jumptext LavRadioTower2NoticeText
@@ -143,5 +213,6 @@ LavenderTower2Fradio_MapEvents:
     bg_event  7,  8, BGEVENT_READ, LavRadioTower2Memo1
     bg_event  13,  8, BGEVENT_READ, LavRadioTower2Memo2
 
-    db 1 ; object events
+    db 2 ; object events
     object_event 13,  7, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LavenderTower2FFullRestore, EVENT_LAVENDER_TOWER_2F_FULL_RESTORE
+    object_event  5,  7, SPRITE_GENTLEMAN, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, ColumboLavenderTowerScript, -1
